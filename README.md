@@ -16,6 +16,15 @@
 
 ---
 
+## 🛠️ Công nghệ sử dụng
+- **Ngôn ngữ lập trình:** Python
+- **Giao diện & Triển khai Web:** Streamlit, Streamlit Community Cloud
+- **Nền tảng Deep Learning:** PyTorch, TorchVision
+- **Xử lý ảnh & Dữ liệu y tế:** Pillow (PIL), NumPy, pydicom (hỗ trợ đọc và xử lý ảnh chuẩn DICOM)
+- **Kiểm thử phần mềm:** pytest
+
+---
+
 ## 🚀 Hướng dẫn sử dụng nhanh
 1. Truy cập đường dẫn Live Demo ở trên.
 2. Tải lên ảnh X-quang phổi của bạn hoặc chọn một ảnh mẫu có sẵn trên giao diện.
