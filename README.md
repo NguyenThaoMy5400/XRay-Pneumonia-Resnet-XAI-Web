@@ -18,7 +18,7 @@
 
 ## 🚀 Hướng dẫn sử dụng nhanh
 1. Truy cập đường dẫn Live Demo ở trên.
-2. Tải lên ảnh X-quang ngực của bạn hoặc chọn một ảnh mẫu có sẵn trên giao diện.
+2. Tải lên ảnh X-quang phổi của bạn hoặc chọn một ảnh mẫu có sẵn trên giao diện.
 3. Điều chỉnh thanh ngưỡng ở thanh bên trái (Sidebar) nếu muốn.
 4. Xem kết quả dự đoán và bản đồ vùng nghi ngờ hiển thị ngay trên màn hình.
 
