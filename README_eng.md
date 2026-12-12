@@ -2,7 +2,7 @@
 
 A web application that supports screening and detection of **Pneumonia** signs from chest X-ray images, with visualizations of suspected lesion areas for faster visual assessment.
 
-🔗 **Live Demo:** [Open the Streamlit app](https://rsna-pneumonia-xai.streamlit.app/)
+🔗 **Live Demo:**  [![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://rsna-pneumonia-xai.streamlit.app/)
 
 ---
 
