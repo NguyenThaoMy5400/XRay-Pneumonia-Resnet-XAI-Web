@@ -2,7 +2,7 @@
 
 Ứng dụng web hỗ trợ sàng lọc và phát hiện dấu hiệu **Viêm phổi (Pneumonia)** từ ảnh chụp X-quang, trực quan hóa vùng nghi ngờ tổn thương giúp hỗ trợ quan sát nhanh.
 
-🔗 **Trải nghiệm trực tiếp (Live Demo):** [Mở ứng dụng Streamlit](https://rsna-pneumonia-xai.streamlit.app/)
+🔗 **Trải nghiệm trực tiếp (Live Demo):**  [![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://rsna-pneumonia-xai.streamlit.app/)
 
 ---
 
